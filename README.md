@@ -26,9 +26,14 @@ The workflow connects the following stages:
 
 ## Used in autonomous closed-loop molecular discovery
 
-> **This pipeline was used for the molecular-design component of
+> **This pipeline was proposed in
 > [*Toward fully autonomous closed-loop molecular discovery – A case study on
-> JAK targets*](https://doi.org/10.26434/chemrxiv-2026-q7xdt) (ChemRxiv, 2026).**
+> JAK targets*](https://doi.org/10.26434/chemrxiv-2026-q7xdt) (Digital Discovery, 2026).**
+
+> **The pipeline was subsequently also applied in
+> [*AI-assisted fragment-based drug discovery of SARS-CoV-2 macrodomain binders
+> validated by NMR and X-ray crystallography*](https://www.nature.com/articles/s42004-026-02138-9) 
+> (Communications Chemistry, 2026).**
 
 In that JAK-family case study, the computational workflow was connected to
 IBM's RoboRXN synthesis automation and Arctoris' Ulysses automated *in vitro*
@@ -297,20 +302,22 @@ running its retrosynthesis stage.
 
 ## Citation
 
-If you use this pipeline, please cite the paper in which it was applied:
+If you use this pipeline, please cite the papers in which it was applied:
 
 ```bib
 @article{born2026toward,
-  title = {Toward fully autonomous closed-loop molecular discovery -- A case study on {JAK} targets},
-  author = {Born, Jannis and Baldassari, Carlo and Grabocka, Doriela and
-            Cardinale, Antonio and Schilter, Oliver and Castrogiovanni, Alessandro and
-            Leonov, Artem and Skogh, Filip and Singh, Jeeven and Xiong, Yaoyao and
-            Evans, John and Fleming, Thomas and Laino, Teodoro and Manica, Matteo},
-  year = {2026},
-  month = jan,
-  publisher = {American Chemical Society (ACS)},
-  doi = {10.26434/chemrxiv-2026-q7xdt},
-  url = {https://doi.org/10.26434/chemrxiv-2026-q7xdt},
-  note = {ChemRxiv preprint}
+  title={Toward full-cycle automation of closed-loop molecular discovery--a case study on JAK targets},
+  author={Born, Jannis and Baldassari, Carlo and Grabocka, Doriela and Cardinale, Antonio and Schilter, Oliver and Castrogiovanni, Alessandro and Leonov, Artem and Skogh, Filip and Singh, Jeeven and Xiong, Yaoyao and others},
+  journal={Digital Discovery},
+  year={2026},
+  publisher={The Royal Society of Chemistry}
+}
+
+@article{aledavood2026ai,
+  title={AI-assisted fragment-based drug discovery of SARS-CoV-2 macrodomain binders validated by NMR and X-ray crystallography},
+  author={Aledavood, Elnaz and Ramos-Inza, Sandra and Born, Jannis and Lambert, Megan and Berg, Hannes and K{\"o}hler, Jan Michael and Niesteruk, Anna and Sreeramulu, Sridhar and Thompson, Amy J and Mikolajek, Halina and others},
+  journal={Communications Chemistry},
+  year={2026},
+  publisher={Nature Publishing Group UK, London}
 }
 ```
